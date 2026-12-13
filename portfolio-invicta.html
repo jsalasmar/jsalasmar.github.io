@@ -107,6 +107,113 @@
                 <li><strong>Steam Page</strong>: <a href="https://store.steampowered.com/app/2432450/INVICTA_The_Next_Queen/" target="_blank">INVICTA: The Next Queen</a></li>
               </ul>
             </div>
+          </div>
+
+        </div>
+
+        <div class="portfolio-description" style="margin-top: 40px;">
+          <h2>About the project</h2>
+          <p>
+            INVICTA: The Next Queen is a top-down soulslike published on Steam. It was developed by Dark Moth Games as a large final-year university project, organised with studio-style roles, milestones and version control (Perforce and Git), working alongside designers and artists. I was a gameplay and AI programmer, responsible for the combat systems and the final boss.
+          </p>
+        </div>
+
+        <div class="row gy-4 align-items-center" style="margin-top: 20px;">
+          <div class="col-lg-6">
+            <img src="assets/img/portfolio/portfolio-1.jpg" class="img-fluid rounded" alt="INVICTA: The Next Queen gameplay">
+          </div>
+          <div class="col-lg-6">
+            <div class="portfolio-description">
+              <h3>Modular combo system</h3>
+              <p>
+                I built a data-driven combo system where designers could assemble attacks from a list of attack types, in any order and length. The shipped game used a three-hit combo for the basic attack, but the system supported longer or shorter chains without code changes, which made it a powerful tool for iterating on combat feel.
+              </p>
+              <p>
+                The hard part was making it work cleanly with every other combat system: attacking, parrying and blocking all had to interrupt, chain and react correctly depending on the state of the combo.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="row gy-4" style="margin-top: 20px;">
+          <div class="col-lg-12">
+            <div class="portfolio-description">
+              <h3>Combat components and enemy lifecycle</h3>
+              <p>
+                Combat was built from reusable components shared between the player and enemies, so new enemy types inherited the same foundations instead of duplicating logic:
+              </p>
+              <ul>
+                <li><strong>Modular health and basic-attack components</strong> used by both the player character and enemies.</li>
+                <li><strong>Attack and Parry unified into a single Combat component</strong>, to optimise their use and improve how combat flowed.</li>
+                <li><strong>Enemy detection for attacks</strong>, knockback both on taking damage and on parrying, and enemy stun.</li>
+                <li><strong>Enemy lifecycle handling</strong>: deactivation, saving each enemy's spawn position in BeginPlay, and reset functions for the player and the base enemy so encounters could restart cleanly.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="row gy-4 align-items-center" style="margin-top: 20px;">
+          <div class="col-lg-6">
+            <div class="portfolio-description">
+              <h3>Final boss AI</h3>
+              <p>
+                I programmed the final boss's behaviour trees across four phases, each triggered at 25% health thresholds and adapted to that phase. The boss had four attack types, including rotating-hitbox attacks and attacks driven by the sword's own hitbox, plus a phase where it unfroze the golden rat statues in the arena to fight alongside it.
+              </p>
+              <p>
+                Its decisions weighed distance to the player, remaining health, and how long it had gone without attacking or moving, so the fight stayed dynamic instead of falling into a fixed pattern.
+              </p>
+              <p>
+                I also worked directly with artists on animation integration and visual bug fixing, and with designers to implement the new attacks and changes they asked for.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <img src="https://img.youtube.com/vi/cyqscX36sB4/maxresdefault.jpg" class="img-fluid rounded" alt="INVICTA: The Next Queen trailer">
+          </div>
+        </div>
+
+        <div class="row gy-4" style="margin-top: 20px;">
+          <div class="col-lg-12">
+            <div class="portfolio-description">
+              <h3>Debugging and optimisation</h3>
+              <p>
+                Alongside new systems I handled testing, bug fixing and optimisation, keeping real-time performance stable as content grew. One example was tracking down an attack bug where damage was applied inconsistently, sometimes higher and sometimes lower than the configured value.
+              </p>
+              <p>
+                Working in a large multidisciplinary team taught me to iterate on gameplay from design and art feedback, and to keep systems maintainable and configurable so other disciplines could work with them.
+              </p>
+            </div>
+          </div>
+        </div>
+
+
+      </div>
+    </section><!-- End Breadcrumbs -->
+
+    <!-- ======= Portfolio Details Section ======= -->
+    <section id="portfolio-details" class="portfolio-details">
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-8">
+            <!-- Embed YouTube Video -->
+            <div class="portfolio-details-video">
+                <iframe width="100%" height="480" src="https://www.youtube.com/embed/cyqscX36sB4?si=lTMIgZqsZczJyHRo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
+            </div>
+        </div>
+
+          <div class="col-lg-4">
+            <div class="portfolio-info">
+              <h3>Project information</h3>
+              <ul>
+                <li><strong>Engine / Language</strong>: Unreal Engine 4, C++</li>
+                <li><strong>My role</strong>: Gameplay &amp; AI Programmer</li>
+                <li><strong>Team</strong>: Dark Moth Games — large university project run like a real studio</li>
+                <li><strong>When</strong>: 2022–2023</li>
+                <li><strong>Steam Page</strong>: <a href="https://store.steampowered.com/app/2432450/INVICTA_The_Next_Queen/" target="_blank">INVICTA: The Next Queen</a></li>
+              </ul>
+            </div>
             <div class="portfolio-description">
               <h2>About the project</h2>
               <p>
