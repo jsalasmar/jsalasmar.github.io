@@ -90,7 +90,7 @@
         <div class="row gy-4">
 
           <div class="col-lg-8">
-            <img src="assets/img/portfolio/portfolio-2.jpg" class="img-fluid rounded" alt="Noodle: A Big Adventure">
+            <iframe width="100%" height="480" src="https://www.youtube.com/embed/rTYF3efRY6A" title="Noodle: A Big Adventure gameplay" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
           </div>
 
           <div class="col-lg-4">
@@ -98,9 +98,9 @@
               <h3>Project information</h3>
               <ul>
                 <li><strong>Platform / Language</strong>: PlayStation 5, C++</li>
-                <li><strong>My role</strong>: <!-- TODO: role --></li>
-                <li><strong>Team</strong>: <!-- TODO: team / context --></li>
-                <li><strong>When</strong>: <!-- TODO: year --></li>
+                <li><strong>My role</strong>: Gameplay &amp; Engine Programmer</li>
+                <li><strong>Team</strong>: 4 programmers, 2 designers, 1 artist</li>
+                <li><strong>When</strong>: 2024</li>
               </ul>
             </div>
           </div>
@@ -109,18 +109,45 @@
 
         <div class="portfolio-description" style="margin-top: 40px;">
           <h2>About the project</h2>
-          <p><!-- TODO: what the game is --></p>
+          <p>
+            Noodle: A Big Adventure is a physics-based snake game for PlayStation 5, inspired by Snake Pass, built in C++ on a custom PS5 engine. Our team of four programmers, two designers and one artist merged the engines each programmer had built previously, combining everyone's features into a single engine, and then kept developing the engine and the game in parallel.
+          </p>
         </div>
 
         <div class="row gy-4 align-items-center" style="margin-top: 20px;">
           <div class="col-lg-6">
-            <!-- TODO: screenshot -->
+            <img src="assets/img/portfolio/noodle-logo.png" class="img-fluid rounded" alt="Noodle: A Big Adventure logo">
           </div>
           <div class="col-lg-6">
             <div class="portfolio-description">
-              <h3>What I personally implemented</h3>
-              <p><!-- TODO: systems --></p>
+              <h3>Snake movement</h3>
+              <p>
+                The core challenge of the game was the snake's movement: in Snake Pass-style gameplay everything depends on physics, and making a long body slither, coil and climb in a way that feels controllable is genuinely hard. A teammate built the physics engine for our PS5 engine, and I used it to implement the snake player movement, including momentum on movement and fixing the cases where the snake would fly off instead of staying grounded.
+              </p>
             </div>
+          </div>
+        </div>
+
+        <div class="row gy-4 align-items-center" style="margin-top: 20px;">
+          <div class="col-lg-6">
+            <div class="portfolio-description">
+              <h3>Engine work</h3>
+              <p>
+                Because we were building the game on our own engine, gameplay work constantly turned into engine work. My contributions included:
+              </p>
+              <ul>
+                <li><strong>Sound system integration</strong> — merging the previous semester's sound work into the combined engine.</li>
+                <li><strong>Camera and input</strong> — a basic camera attached to an object to start testing input on the PS5 controller.</li>
+                <li><strong>Rendering features</strong> — normal mapping, fixing the PBR pipeline, and shadow work.</li>
+                <li><strong>Physics library features</strong> — extending the physics lib as the snake movement demanded more from it.</li>
+              </ul>
+              <p>
+                I also took part in the team's technical documentation and planning: TDD, TRC, milestones and test plan, across a January to May 2024 development cycle.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <img src="assets/img/portfolio/noodle-example1.png" class="img-fluid rounded" alt="Noodle: A Big Adventure gameplay on PlayStation 5">
           </div>
         </div>
 
